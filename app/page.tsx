@@ -15,7 +15,7 @@ export default function HomePage() {
             Explore Modules
           </Link>
           <Link href="/advisor" className="px-5 py-2.5 bg-white border border-slate-300 text-slate-700 font-medium rounded-lg hover:bg-slate-50 transition">
-            Chat with AI
+            Chat with AI!
           </Link>
         </div>
       </div>
